@@ -1,0 +1,123 @@
+html{
+    font-size: 10px;
+    width: 100%;
+    height: 100%;
+}
+body {
+    width: 100%;
+    height: 100%;
+    font-size: 1.6rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.layout {
+    width: 100%;
+    min-height: 100%;
+    background-color: #212121;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout__nav {
+    width: 40rem;
+    height: 40rem;
+    position: relative;
+    border-radius: 50%;
+}
+
+.nav__list {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.list__item {
+    color: #0b8b9c;
+    font-size: 3rem;
+    background-color: #FFF;
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 300ms linear;
+    position: absolute;  /*para que no salgan ovalados y no redondos los iconos*/
+}
+
+.list__item:hover .fa-solid,
+.list__item:hover .fa-brands {
+    color: #025661;
+}
+
+.list__open > .list__item:nth-child(1) {
+    transform: translate(-15rem, 6rem);
+    transition-delay: 100ms; /* tranistion-delay; para que vayan apareciendo poco a poco, escalonadamente*/
+}
+
+.list__open > .list__item:nth-child(2) {
+    transform: translate(15rem, -6rem);
+    transition-delay: 400ms;
+}
+
+.list__open > .list__item:nth-child(3) {
+    transform: translate(15rem, 6rem);
+    transition-delay: 500ms;
+}
+
+.list__open > .list__item:nth-child(4) {
+    transform: translateY(15rem);
+    transition-delay: 600ms; 
+
+}
+
+.list__open > .list__item:nth-child(5) {
+    transform: translateY(-15rem);
+    transition-delay: 300ms;
+}
+
+.list__open > .list__item:nth-child(6) {
+    transform: translate(-15rem, -6rem);
+    transition-delay: 200ms;
+
+}
+
+.nav__btn {
+    color: #0b8b9c;
+    font-size: 3rem;
+    background-color: #FFF;
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+    border: none;
+    top: 50%;
+    left: 50%;
+    outline: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 300ms linear;
+    transform: translate(-50%, -50%);
+    position: absolute; 
+    cursor: pointer;
+}
+
+.nav__btn:hover {
+    color: #025661;
+}
+
+.btn__icon-plus,
+.btn__icon-xmark {
+    display: none;
+}
+
+.btn__show {
+    display: block;
+}
